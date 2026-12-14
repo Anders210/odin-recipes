@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suggest a food spot</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body id="top">
+    <header>
+      <h1>Suggest a Spot On The Island</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Back home</a></li>
+          <li><a href="akara-joint.html">Akara joint</a></li>
+          <li><a href="jellof.html">Jello</a></li>
+          <li><a href="puff-puff.html">Puff puff</a></li>
+          <li><a href="suya.html">Suya</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="recipe-page">
+      <p>
+        Know a great Suya spot, akara joint, or incredible restaurant? Share it
+        below.
+      </p>
+      <form>
+        <p>
+          <label for="spot-name">Spot/Restaurant</label><br />
+          <input type="text" id="spot-name" name="spot-name" required />
+        </p>
+        <p>
+          <label for="area">Area in Lekki</label><br />
+          <select id="area" name="area">
+            <option value="Lekki phase1">Lekki phase1</option>
+            <option value="Ikate">Ikate</option>
+            <option value="Jakande">Jakande</option>
+            <option value="Cheveron">Cheveron</option>
+            <option value="Aja">Ajah</option>
+          </select>
+        </p>
+        <p>Price rang</p>
+        <p>
+          <input type="radio" id="budget" name="price" value="budget" checked />
+          <label for="budget">Budget Friendly (Under ₦3,000)</label><br />
+
+          <input type="radio" id="mid" name="price" value="mid" />
+          <label for="mid">Mid-Range (₦3,000 – ₦10,000)</label><br />
+
+          <input type="radio" id="fancy" name="price" value="fancy" />
+          <label for="fancy">Fine Dining (₦10,000+)</label>
+        </p>
+        <p>
+          <label for="notes">What should we order there?</label><br />
+          <textarea id="notes" name="notes" rows="4" cols="40"></textarea>
+        </p>
+        <button type="submit">Submit Spot</button>
+        <a href="#">Back to top</a>
+      </form>
+    </main>
+  </body>
+</html>
